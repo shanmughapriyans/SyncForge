@@ -1,0 +1,39 @@
+# ── Dependencies ───────────────────────────────────────────────────────────────
+node_modules/
+.pnpm-store/
+
+# ── Build outputs ──────────────────────────────────────────────────────────────
+dist/
+out/
+.next/
+build/
+
+# ── Prisma generated client ────────────────────────────────────────────────────
+packages/database/src/generated/
+
+# ── Next.js ────────────────────────────────────────────────────────────────────
+next-env.d.ts
+apps/web/next-env.d.ts
+apps/web/.next/
+
+# ── Environment files (NEVER commit secrets) ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+apps/server/.env
+apps/web/.env.local
+packages/database/.env
+
+# ── Turbo cache ────────────────────────────────────────────────────────────────
+.turbo/
+
+# ── OS / Editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.pem
+.vscode/settings.json
+
+# ── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+pnpm-debug.log*
